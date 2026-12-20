@@ -240,10 +240,10 @@ importers:
         specifier: workspace:*
         version: link:../../packages/sentence-store
       '@koa/bodyparser':
-        specifier: ^5.0.0
+        specifier: 5.0.0
         version: 5.0.0
       '@koa/cors':
-        specifier: ^4.0.0
+        specifier: 4.0.0
         version: 4.0.0
       '@koa/router':
         specifier: 15.7.1
