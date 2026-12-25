@@ -246,8 +246,8 @@ importers:
         specifier: ^4.0.0
         version: 4.0.0
       '@koa/router':
-        specifier: 15.7.1
-        version: 15.7.1(koa@3.3.0)(supports-color@5.5.0)
+        specifier: 16.0.0
+        version: 16.0.0(koa@3.3.0)(supports-color@5.5.0)
       '@sentry/integrations':
         specifier: 7.57.0
         version: 7.57.0
@@ -639,9 +639,9 @@ packages:
     resolution: {integrity: sha512-Y4RrbvGTlAaa04DBoPBWJqDR5gPj32OOz827ULXfgB1F7piD1MB/zwn8JR2LAnvdILhxUbXbkXGWuNVsFuVFCQ==}
     engines: {node: '>= 14.0.0'}
 
-  '@koa/router@15.7.1':
-    resolution: {integrity: sha512-dAMN3Sp/YBSSpaJ/Mgb2emPs4nPWnrKyfv+Zy22AQGBDC53gClhBwiyXdaC/ZPccMs7JWnzgIl1ungYyzyoScg==}
-    engines: {node: '>= 20'}
+  '@koa/router@16.0.0':
+    resolution: {integrity: sha512-IGdtvtgC7+uug+74o2DrPXLd25IQxAB0qeQCTox3RFYMlEAmcADLQNmZIusCMfvFLdoGxtcEHUwFF+jHCvZ9tg==}
+    engines: {node: '>= 22'}
     peerDependencies:
       koa: ^2.0.0 || ^3.0.0
 
@@ -1689,6 +1689,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -4066,7 +4067,7 @@ snapshots:
     dependencies:
       vary: 1.1.2
 
-  '@koa/router@15.7.1(koa@3.3.0)(supports-color@5.5.0)':
+  '@koa/router@16.0.0(koa@3.3.0)(supports-color@5.5.0)':
     dependencies:
       debug: 4.4.3(supports-color@5.5.0)
       http-errors: 2.0.1
